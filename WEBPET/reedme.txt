@@ -1,1 +1,3 @@
-
+# install arduino ide
+# install esp32, Arduino esp32 borads
+# 
